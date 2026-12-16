@@ -962,6 +962,11 @@ hash = "e527938b55313f3b63fb706a92c4bc7daa42254a5f9b3f070719a2c2d36bd927"
 metafile = true
 
 [[files]]
+file = "mods/handson-vanilla.pw.toml"
+hash = "56a4469a4fb927a0ea86dcbaedae1510ee338fe821559911fa94766bd2cf7f54"
+metafile = true
+
+[[files]]
 file = "mods/invmove.pw.toml"
 hash = "d3993d3799faf90e195a7e1c73cb8319ef6f6e31cb1bce132b18bbe2e46799e9"
 metafile = true
