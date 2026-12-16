@@ -1,0 +1,13 @@
+name = "Hands-On Delight"
+filename = "handson_delight-forge-1.20.1-1.9.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/akw8BJFr/versions/SiC0Ex9H/handson_delight-forge-1.20.1-1.9.0.jar"
+hash-format = "sha512"
+hash = "5cbc2aa9ccf4574eff0b7e28fc87533ab99568289efaa73cdd706de434d77a5135091084086f24f7b59781ec8872693725e47779432e52c9217a48f1b0ff6ea6"
+
+[update]
+[update.modrinth]
+mod-id = "akw8BJFr"
+version = "SiC0Ex9H"

@@ -863,6 +863,11 @@ hash = "9eefd607e0d54ec444e798ccdeede1a09a3939440bd1e11c11b84c07a5134be2"
 metafile = true
 
 [[files]]
+file = "mods/diegesis-api.pw.toml"
+hash = "c4d9430363f8b3c088a74374918f58366aac5dd709128aa15ed46c6721d0bdc0"
+metafile = true
+
+[[files]]
 file = "mods/disable-enderman-picking-up-blocks.pw.toml"
 hash = "a7ffda093457e5910f6a747c997723ee8baca1e11d13acbc753ee9b973250c76"
 metafile = true
@@ -949,6 +954,11 @@ metafile = true
 [[files]]
 file = "mods/handcrafted.pw.toml"
 hash = "db495b3ac268709a2ba673bfe220b10257fb7dae549f94bfbd539617d571f131"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight.pw.toml"
+hash = "e527938b55313f3b63fb706a92c4bc7daa42254a5f9b3f070719a2c2d36bd927"
 metafile = true
 
 [[files]]
