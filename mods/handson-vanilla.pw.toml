@@ -1,0 +1,13 @@
+name = "Hands-On Vanilla"
+filename = "handson_vanilla-forge-1.20.1-1.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vXV0SE04/versions/8Z6zxn4P/handson_vanilla-forge-1.20.1-1.4.1.jar"
+hash-format = "sha512"
+hash = "8ecf967baeffe56d72f241c86b670c32150a379d688cec3e9c4ed6d906094f58ae7c3890cfae4cda6a8039cacb453e778d9ae5012e2227dcc8376a2a215d919e"
+
+[update]
+[update.modrinth]
+mod-id = "vXV0SE04"
+version = "8Z6zxn4P"
