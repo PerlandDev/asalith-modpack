@@ -693,6 +693,11 @@ file = "config/xaero/world-map/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "f9a60f1fa7696847424dcfbdc9c9f6f113eb16d31664e8327c6919e8d929e719"
+metafile = true
+
+[[files]]
 file = "mods/additional-banners.pw.toml"
 hash = "5b9b3a0bec30f37f5199949c3cf4a49ed6a22ecee9682cadf981b9e03705f700"
 metafile = true
